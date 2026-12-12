@@ -1,2 +1,4 @@
-# Ola Mundo
-Primeiro repositorio do curso de Git e GitHub
+# Ola, Mundo!
+Primeiro repositório do curso de Git e GitHub
+
+Repositório criado durante uma aula ao vivo!
